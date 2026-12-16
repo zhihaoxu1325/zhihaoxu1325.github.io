@@ -146,9 +146,11 @@ redirect_from:
 
 - <span class="badge">TACO'26</span> &nbsp;**Differential Fuzz to Test Instruction Set Simulator Tools**
 
-  <span style="font-size:15px;"> Xinlong Zhang, Shikai Guo\*, Zihan Liang, <strong><em>Zhihao Xu\*</em></strong>, Xiaochen Li, He Jiang.</span>
+  <span style="font-size:15px;"> Xinlong Zhang, Shikai Guo\*, Zihan Liang, <strong><em>Zhihao Xu\*</em></strong>, Hui Li, Qian Ma, Feng Min, Xiaochen Li, He Jiang.</span>
 
   <span style="font-size:15px;"> Accepted for publication in *ACM Transactions on Architecture and Code Optimization*. (<span style="color:red">CCF-A</span>)</span>
+
+  📄[[paper (author version)]](docs/Differential_Fuzz_TACO_2026.pdf)
 
 
 
